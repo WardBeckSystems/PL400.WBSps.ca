@@ -14,7 +14,7 @@ The four carts are summed into one stereo 48 kHz flow, `wbs-carts-pl400-<n>`, wi
 | File | |
 |---|---|
 | `web/PL400.ts` | the face (`pl400Html`, `paintPl400`) |
-| `web/carts.ts` | the client of the Audio Tap's `/api/carts` (`apps/carts`), shared with [Cart-Library.WBSps.ca](https://github.com/WardBeckSystems/Cart-Library.WBSps.ca) |
+| `web/carts.ts` | the client of the Audio Tap's `/api/carts` ([Cart-Library.WBSps.ca](https://github.com/WardBeckSystems/Cart-Library.WBSps.ca) `rust/`), shared with [Cart-Library.WBSps.ca](https://github.com/WardBeckSystems/Cart-Library.WBSps.ca) |
 | `web/pl400.css` | its look; theme rules live in the XTM's `css/themes/` |
 
 The XTM stands eight PL400s after the cart LIBRARY (`src/views/carts-view.ts`). The Audio Tap plays the files: the
