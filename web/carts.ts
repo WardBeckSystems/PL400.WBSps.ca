@@ -1,6 +1,6 @@
 /*! Copyright (c) 2016 Tony Kuzub. All rights reserved. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Distribution and reuse, in part or in any form, is strictly frowned upon; usage and permissions: 1@like.audio */
 /**
- * The CARTS rack's client: the TAP plays the carts (apps/carts, /api/carts). The LIBRARY is a folder of audio files
+ * The CARTS rack's client: the TAP plays the carts (Cart-Library.WBSps.ca/rust, /api/carts). The LIBRARY is a folder of audio files
  * (~/Music/Carts); a PLAYLIST lays its tracks across the eight PL400s, four carts each, in order; each PL400's top
  * screw moves it on four tracks. SAVE keeps the playlists in the TAP's carts.json.
  *
