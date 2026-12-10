@@ -1,4 +1,4 @@
-/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (1@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
+/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /* PL400 cart player (PL400.ts): four carts, each a red two-row screen over its PLAY key and LOOP beside it */
 .pl400-mod { display: flex; flex-direction: column; }
 .pl400-mod .pl-cart { flex: 1 1 0; max-height: 140px; display: flex; flex-direction: column; justify-content: center; gap: 5px; padding: 6px 8px; }
