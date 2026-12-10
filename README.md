@@ -20,4 +20,6 @@ The four carts are summed into one stereo 48 kHz flow, `wbs-carts-pl400-<n>`, wi
 The XTM stands eight PL400s after the cart LIBRARY (`src/views/carts-view.ts`). The Audio Tap plays the files: the
 library folder is `~/Music/Carts` (or `WBS_CARTS_DIR`); WAV, AIFF, FLAC, MP3, AAC / M4A, ALAC and Ogg Vorbis.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
